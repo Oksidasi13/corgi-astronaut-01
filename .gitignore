@@ -1,0 +1,5 @@
+output/
+# Local grader runs / scratch outputs (bundled entry.png stays tracked)
+out/
+*.log
+.DS_Store
